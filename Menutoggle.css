@@ -1,0 +1,29 @@
+<style>
+.menu-toggle {
+display: none;
+font-size: 24px;
+background: none;
+color: white;
+border: none;
+cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+.menu-toggle {
+display: block;
+}
+
+
+.Menu-Horizontal {
+display: none;
+flex-direction: column;
+background: #1a1a1a;
+}
+
+
+.Menu-Horizontal.active {
+display: flex;
+}
+}
+</style>

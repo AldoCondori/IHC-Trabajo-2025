@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #d9d9d9;
+  }
+  
+  
+  .navbar {
+  background: #1f1f1f;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  }
+  
+  
+  .navbar a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  }
+  
+  
+  .navbar a:hover {
+  color: #00bcd4;
+  }
+  
+  
+  .login-section {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  }
+  
+  
+  .login-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+  
+  
+  .login-box input, .login-box button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  }
+  
+  
+  .login-box button {
+  background: #00bcd4;
+  color: white;
+  border: none;
+  cursor: pointer;
+  }
+  
+  
+  .login-box button:hover {
+  background: #0097a7;
+  }
+  
+  
+  .info {
+  console.log("Página cargada correctamente");

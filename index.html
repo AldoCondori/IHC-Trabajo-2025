@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plataforma Empresarial</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Mi Plataforma</div>
+      <nav id="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Conócenos</a>
+        <a href="#video">Video</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="login-section" id="inicio">
+      <div class="login-box">
+        <h2>Login</h2>
+        <input type="text" placeholder="Usuario" />
+        <input type="password" placeholder="Contraseña" />
+        <button>Ingresar</button>
+      </div>
+    </section>
+
+    <section class="info" id="nosotros">
+      <h1>Bienvenido a nuestra plataforma</h1>
+      <p>
+        Esta página web ha sido desarrollada con el objetivo de brindar una
+        experiencia moderna, práctica y eficiente a nuestros usuarios. A través
+        de esta plataforma podrás conocer nuestros servicios, acceder a
+        información clara y utilizar herramientas diseñadas para optimizar la
+        gestión de tu negocio.
+      </p>
+      <p>
+        Ofrecemos soluciones digitales, asesorías personalizadas y un sistema
+        intuitivo que garantiza seguridad, rapidez y facilidad de uso.
+      </p>
+    </section>
+
+    <section class="video" id="video">
+      <h2>Video Promocional</h2>
+      <video controls>
+        <source src="video.mp4" type="video/mp4" />
+        Tu navegador no soporta video HTML5.
+      </video>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <h2>Formulario de contacto</h2>
+      <form>
+        <input type="text" placeholder="Nombre" />
+        <input type="email" placeholder="Correo" />
+        <textarea placeholder="Escriba su mensaje"></textarea>
+        <button>Enviar</button>
+      </form>
+    </section>
+
+    <script src="menu_toggle.js"></script>
+  </body>
+</html>
